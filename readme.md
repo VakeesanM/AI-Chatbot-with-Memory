@@ -10,14 +10,13 @@ Possible Flaws with this method of memory:
 * Agent may forget certain details over some time.
 * Agent may treat certain information as less important, and not include them in the memory summary
 
-
 ## How to Run it Loccally
 
 ```bash
 git clone "https://github.com/VakeesanM/AI-Chatbot-with-Memory.git"
 cd "AI-Chatbot-with-Memory"
 mkdir .env
-# Get a API key from openAI and past into .env
+# Get a API key from openAI and paste into .env
 pip install -r requirements.text
 streamlit run "src/main.py" 
 
